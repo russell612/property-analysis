@@ -3,7 +3,7 @@
     "region": "Bamboo Hills / Segambut",
     "source": "brickz",
     "type": "area_summary",
-    "scraped_at": "2026-11-29T06:09:51.724470",
+    "scraped_at": "2026-11-30T06:50:25.362886",
     "total_transactions": 207,
     "total_projects": 40
   },
@@ -11,7 +11,7 @@
     "region": "Old Klang Road",
     "source": "brickz",
     "type": "area_summary",
-    "scraped_at": "2026-11-29T06:09:56.862329",
+    "scraped_at": "2026-11-30T06:50:29.172892",
     "total_transactions": 468,
     "total_projects": 89
   },
@@ -20,20 +20,20 @@
     "url": "https://napic.jpph.gov.my/archives/pasaran-harta-tanah",
     "type": "publication",
     "source": "napic",
-    "scraped_at": "2026-11-29T06:10:04.312613"
+    "scraped_at": "2026-11-30T06:50:35.141148"
   },
   {
     "title": "Property Sales Data WP. Kuala Lumpur Q3 2026",
     "url": "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian Pasaran Harta Tanah/Jadual Data Transaksi Harta Tanah/Q3 2026/1. Jadual Transaksi Harta Tanah WP. Kuala Lumpur Q3 2026.xlsx",
     "type": "transaction_data_file",
     "source": "napic",
-    "scraped_at": "2026-11-29T06:10:10.115830"
+    "scraped_at": "2026-11-30T06:50:40.282227"
   },
   {
     "title": "Jadual Transaksi Harta Tanah WP. Kuala Lumpur Q1 2026",
     "url": "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian Pasaran Harta Tanah/Jadual Data Transaksi Harta Tanah/Q1 2026/1. Jadual Transaksi Harta Tanah WP. Kuala Lumpur Q1 2026.xlsx",
     "type": "transaction_data_file",
     "source": "napic",
-    "scraped_at": "2026-11-29T06:10:10.115892"
+    "scraped_at": "2026-11-30T06:50:40.282277"
   }
 ]

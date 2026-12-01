@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T06:50:40.301624",
+  "last_updated": "2026-12-01T14:55:48.921407",
   "properties": {
     "Bamboo Hills Residences": {
       "info": {
@@ -773,6 +773,86 @@
           "bedrooms": 2,
           "bathrooms": 2,
           "url": "https://www.propertyguru.com.my/property-listing/savvy-riana-dutamas-for-rent-by-vic-yong-502203465"
+        },
+        {
+          "property": "Bamboo Hills Residences",
+          "region": "Bamboo Hills",
+          "area": "Segambut",
+          "type": "rent",
+          "source": "propertyguru",
+          "scraped_at": "2026-12-01T14:53:11.960115",
+          "title": "Pangsapuri Seri Gembira",
+          "price_text": "RM 1,500 /mo",
+          "price": 1500.0,
+          "price_psf": 1.71,
+          "size_sqft": 876.0,
+          "bedrooms": 3,
+          "bathrooms": 2,
+          "url": "https://www.propertyguru.com.my/property-listing/pangsapuri-seri-gembira-for-rent-by-christine-ng-502511141"
+        },
+        {
+          "property": "Bamboo Hills Residences",
+          "region": "Bamboo Hills",
+          "area": "Segambut",
+          "type": "rent",
+          "source": "propertyguru",
+          "scraped_at": "2026-12-01T14:53:11.961897",
+          "title": "Bayu Puteri 2",
+          "price_text": "RM 1,800 /mo",
+          "price": 1800.0,
+          "price_psf": 1.99,
+          "size_sqft": 904.0,
+          "bedrooms": 3,
+          "bathrooms": 2,
+          "url": "https://www.propertyguru.com.my/property-listing/bayu-puteri-2-for-rent-by-hong-charng-lee-502487122"
+        },
+        {
+          "property": "Bamboo Hills Residences",
+          "region": "Bamboo Hills",
+          "area": "Segambut",
+          "type": "rent",
+          "source": "propertyguru",
+          "scraped_at": "2026-12-01T14:53:11.962395",
+          "title": "Botanika",
+          "price_text": "RM 2,200 /mo",
+          "price": 2200.0,
+          "price_psf": 1.83,
+          "size_sqft": 1200.0,
+          "bedrooms": 3,
+          "bathrooms": 1,
+          "url": "https://www.propertyguru.com.my/property-listing/botanika-for-rent-by-hong-charng-lee-502423583"
+        },
+        {
+          "property": "Bamboo Hills Residences",
+          "region": "Bamboo Hills",
+          "area": "Segambut",
+          "type": "rent",
+          "source": "propertyguru",
+          "scraped_at": "2026-12-01T14:53:11.962902",
+          "title": "Botanika",
+          "price_text": "RM 2,200 /mo",
+          "price": 2200.0,
+          "price_psf": 1.55,
+          "size_sqft": 1422.0,
+          "bedrooms": 3,
+          "bathrooms": 2,
+          "url": "https://www.propertyguru.com.my/property-listing/botanika-for-rent-by-hong-charng-lee-502319436"
+        },
+        {
+          "property": "Bamboo Hills Residences",
+          "region": "Bamboo Hills",
+          "area": "Segambut",
+          "type": "rent",
+          "source": "propertyguru",
+          "scraped_at": "2026-12-01T14:53:11.963406",
+          "title": "Botanika",
+          "price_text": "RM 1,600 /mo",
+          "price": 1600.0,
+          "price_psf": 3.2,
+          "size_sqft": 500.0,
+          "bedrooms": 1,
+          "bathrooms": 500,
+          "url": "https://www.propertyguru.com.my/property-listing/botanika-for-rent-by-hong-charng-lee-502386591"
         }
       ],
       "transactions": [],
@@ -789,12 +869,12 @@
         "rent_price_min": 700.0,
         "rent_price_max": 5200.0,
         "rent_price_median": 2200.0,
-        "rent_price_avg": 2435.71,
-        "total_rent_listings": 7,
+        "rent_price_avg": 2195.83,
+        "total_rent_listings": 12,
         "rent_psf_min": 1.15,
         "rent_psf_max": 4.47,
-        "rent_psf_median": 3.05,
-        "rent_psf_avg": 2.76,
+        "rent_psf_median": 1.99,
+        "rent_psf_avg": 2.44,
         "estimated_yield": 5.29
       }
     },
@@ -12802,7 +12882,7 @@
         "Tuan Residency"
       ],
       "total_sale_listings": 182,
-      "total_rent_listings": 92,
+      "total_rent_listings": 97,
       "total_transactions": 48,
       "stats": {
         "sale_price_min": 333000.0,
@@ -12817,12 +12897,12 @@
         "rent_price_min": 700.0,
         "rent_price_max": 5200.0,
         "rent_price_median": 2200.0,
-        "rent_price_avg": 2248.62,
-        "total_rent_listings": 90,
+        "rent_price_avg": 2228.17,
+        "total_rent_listings": 95,
         "rent_psf_min": 1.15,
         "rent_psf_max": 4.47,
-        "rent_psf_median": 2.19,
-        "rent_psf_avg": 2.26,
+        "rent_psf_median": 2.14,
+        "rent_psf_avg": 2.25,
         "estimated_yield": 4.47,
         "txn_price_min": 175000.0,
         "txn_price_max": 1270000.0,
@@ -12867,41 +12947,25 @@
   ],
   "market_overview": [
     {
-      "region": "Bamboo Hills / Segambut",
-      "source": "brickz",
-      "type": "area_summary",
-      "scraped_at": "2026-11-30T06:50:25.362886",
-      "total_transactions": 207,
-      "total_projects": 40
-    },
-    {
-      "region": "Old Klang Road",
-      "source": "brickz",
-      "type": "area_summary",
-      "scraped_at": "2026-11-30T06:50:29.172892",
-      "total_transactions": 468,
-      "total_projects": 89
-    },
-    {
       "title": "Property Market",
       "url": "https://napic.jpph.gov.my/archives/pasaran-harta-tanah",
       "type": "publication",
       "source": "napic",
-      "scraped_at": "2026-11-30T06:50:35.141148"
+      "scraped_at": "2026-12-01T14:55:43.132443"
     },
     {
       "title": "Property Sales Data WP. Kuala Lumpur Q3 2026",
       "url": "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian Pasaran Harta Tanah/Jadual Data Transaksi Harta Tanah/Q3 2026/1. Jadual Transaksi Harta Tanah WP. Kuala Lumpur Q3 2026.xlsx",
       "type": "transaction_data_file",
       "source": "napic",
-      "scraped_at": "2026-11-30T06:50:40.282227"
+      "scraped_at": "2026-12-01T14:55:48.902215"
     },
     {
       "title": "Jadual Transaksi Harta Tanah WP. Kuala Lumpur Q1 2026",
       "url": "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian Pasaran Harta Tanah/Jadual Data Transaksi Harta Tanah/Q1 2026/1. Jadual Transaksi Harta Tanah WP. Kuala Lumpur Q1 2026.xlsx",
       "type": "transaction_data_file",
       "source": "napic",
-      "scraped_at": "2026-11-30T06:50:40.282277"
+      "scraped_at": "2026-12-01T14:55:48.902264"
     }
   ],
   "news": [],

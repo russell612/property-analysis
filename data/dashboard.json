@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T14:55:48.921407",
+  "last_updated": "2026-12-02T20:37:02.582694",
   "properties": {
     "Bamboo Hills Residences": {
       "info": {
@@ -1544,6 +1544,22 @@
           "bedrooms": 3,
           "bathrooms": 3,
           "url": "https://www.propertyguru.com.my/property-listing/oaka-residences-for-sale-by-yvonne-yep-60576846"
+        },
+        {
+          "property": "GenStarz",
+          "region": "Old Klang Road",
+          "area": "Old Klang Road",
+          "type": "sale",
+          "source": "propertyguru",
+          "scraped_at": "2026-12-02T20:35:46.751407",
+          "title": "Oaka Residences",
+          "price_text": "RM 700,000",
+          "price": 700000.0,
+          "price_psf": 583.33,
+          "size_sqft": 1200.0,
+          "bedrooms": 2,
+          "bathrooms": 1,
+          "url": "https://www.propertyguru.com.my/property-listing/oaka-residences-for-sale-by-yvonne-yep-60576853"
         }
       ],
       "rent_listings": [],
@@ -1552,12 +1568,12 @@
         "sale_price_min": 448000.0,
         "sale_price_max": 1008000.0,
         "sale_price_median": 613800.0,
-        "sale_price_avg": 648492.31,
-        "total_sale_listings": 39,
+        "sale_price_avg": 649780.0,
+        "total_sale_listings": 40,
         "sale_psf_min": 394.12,
         "sale_psf_max": 1026.46,
         "sale_psf_median": 690.77,
-        "sale_psf_avg": 713.45
+        "sale_psf_avg": 710.2
       }
     },
     "Scenaria @ North Kiara Hills": {
@@ -12843,19 +12859,19 @@
         "Millerz Square",
         "D'Ivo Residences"
       ],
-      "total_sale_listings": 266,
+      "total_sale_listings": 267,
       "total_rent_listings": 111,
       "total_transactions": 68,
       "stats": {
         "sale_price_min": 216000.0,
         "sale_price_max": 4500000.0,
         "sale_price_median": 449000.0,
-        "sale_price_avg": 598440.11,
-        "total_sale_listings": 266,
+        "sale_price_avg": 598820.48,
+        "total_sale_listings": 267,
         "sale_psf_min": 243.53,
         "sale_psf_max": 7200.0,
         "sale_psf_median": 511.11,
-        "sale_psf_avg": 590.85,
+        "sale_psf_avg": 590.82,
         "rent_price_min": 500.0,
         "rent_price_max": 4300.0,
         "rent_price_median": 2000.0,
@@ -12947,25 +12963,33 @@
   ],
   "market_overview": [
     {
+      "region": "Bamboo Hills / Segambut",
+      "source": "brickz",
+      "type": "area_summary",
+      "scraped_at": "2026-12-02T20:36:48.865572",
+      "total_transactions": 207,
+      "total_projects": 40
+    },
+    {
       "title": "Property Market",
       "url": "https://napic.jpph.gov.my/archives/pasaran-harta-tanah",
       "type": "publication",
       "source": "napic",
-      "scraped_at": "2026-12-01T14:55:43.132443"
+      "scraped_at": "2026-12-02T20:36:56.778849"
     },
     {
       "title": "Property Sales Data WP. Kuala Lumpur Q3 2026",
       "url": "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian Pasaran Harta Tanah/Jadual Data Transaksi Harta Tanah/Q3 2026/1. Jadual Transaksi Harta Tanah WP. Kuala Lumpur Q3 2026.xlsx",
       "type": "transaction_data_file",
       "source": "napic",
-      "scraped_at": "2026-12-01T14:55:48.902215"
+      "scraped_at": "2026-12-02T20:37:02.564025"
     },
     {
       "title": "Jadual Transaksi Harta Tanah WP. Kuala Lumpur Q1 2026",
       "url": "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian Pasaran Harta Tanah/Jadual Data Transaksi Harta Tanah/Q1 2026/1. Jadual Transaksi Harta Tanah WP. Kuala Lumpur Q1 2026.xlsx",
       "type": "transaction_data_file",
       "source": "napic",
-      "scraped_at": "2026-12-01T14:55:48.902264"
+      "scraped_at": "2026-12-02T20:37:02.564069"
     }
   ],
   "news": [],

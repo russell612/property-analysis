@@ -8254,5 +8254,21 @@
     "bedrooms": 3,
     "bathrooms": 3,
     "url": "https://www.propertyguru.com.my/property-listing/oaka-residences-for-sale-by-yvonne-yep-60576846"
+  },
+  {
+    "property": "GenStarz",
+    "region": "Old Klang Road",
+    "area": "Old Klang Road",
+    "type": "sale",
+    "source": "propertyguru",
+    "scraped_at": "2026-12-02T20:35:46.751407",
+    "title": "Oaka Residences",
+    "price_text": "RM 700,000",
+    "price": 700000.0,
+    "price_psf": 583.33,
+    "size_sqft": 1200.0,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "url": "https://www.propertyguru.com.my/property-listing/oaka-residences-for-sale-by-yvonne-yep-60576853"
   }
 ]

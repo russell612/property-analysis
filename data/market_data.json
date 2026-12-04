@@ -1,31 +1,23 @@
 [
   {
-    "region": "Bamboo Hills / Segambut",
-    "source": "brickz",
-    "type": "area_summary",
-    "scraped_at": "2026-12-02T20:36:48.865572",
-    "total_transactions": 207,
-    "total_projects": 40
-  },
-  {
     "title": "Property Market",
     "url": "https://napic.jpph.gov.my/archives/pasaran-harta-tanah",
     "type": "publication",
     "source": "napic",
-    "scraped_at": "2026-12-02T20:36:56.778849"
+    "scraped_at": "2026-12-04T00:12:57.961614"
   },
   {
     "title": "Property Sales Data WP. Kuala Lumpur Q3 2026",
     "url": "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian Pasaran Harta Tanah/Jadual Data Transaksi Harta Tanah/Q3 2026/1. Jadual Transaksi Harta Tanah WP. Kuala Lumpur Q3 2026.xlsx",
     "type": "transaction_data_file",
     "source": "napic",
-    "scraped_at": "2026-12-02T20:37:02.564025"
+    "scraped_at": "2026-12-04T00:13:03.683030"
   },
   {
     "title": "Jadual Transaksi Harta Tanah WP. Kuala Lumpur Q1 2026",
     "url": "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian Pasaran Harta Tanah/Jadual Data Transaksi Harta Tanah/Q1 2026/1. Jadual Transaksi Harta Tanah WP. Kuala Lumpur Q1 2026.xlsx",
     "type": "transaction_data_file",
     "source": "napic",
-    "scraped_at": "2026-12-02T20:37:02.564069"
+    "scraped_at": "2026-12-04T00:13:03.683095"
   }
 ]

@@ -1,0 +1,174 @@
+{
+  "sale": [
+    {
+      "property": "Bamboo Hills Residences",
+      "region": "Bamboo Hills",
+      "source": "iproperty",
+      "type": "building_info",
+      "scraped_at": "2026-12-09T10:10:34.065050",
+      "total_units": 517
+    }
+  ],
+  "rent": [
+    {
+      "property": "Bamboo Hills Residences",
+      "region": "Bamboo Hills",
+      "source": "iproperty",
+      "type": "building_info",
+      "scraped_at": "2026-12-09T10:10:51.745996",
+      "total_units": 517
+    }
+  ],
+  "transactions": [
+    {
+      "region": "Bamboo Hills / Segambut",
+      "source": "brickz",
+      "scraped_at": "2026-12-09T10:12:47.029384",
+      "property": "THE ERA @ DUTA NORTH",
+      "unit_type": "SERVICE RESIDENCE",
+      "price_psf": 794.0,
+      "price": 814770.0,
+      "price_text": "814,770"
+    },
+    {
+      "region": "Bamboo Hills / Segambut",
+      "source": "brickz",
+      "scraped_at": "2026-12-09T10:12:47.029531",
+      "property": "TAMAN SRI SINAR",
+      "unit_type": "TERRACE HOUSE",
+      "price_psf": 630.0,
+      "price": 418000.0,
+      "price_text": "418,000"
+    },
+    {
+      "region": "Bamboo Hills / Segambut",
+      "source": "brickz",
+      "scraped_at": "2026-12-09T10:12:47.029655",
+      "property": "KONDOMINIUM MULBERI",
+      "unit_type": "CONDOMINIUM",
+      "price_psf": 526.0,
+      "price": 576700.0,
+      "price_text": "576,700"
+    },
+    {
+      "region": "Bamboo Hills / Segambut",
+      "source": "brickz",
+      "scraped_at": "2026-12-09T10:12:47.029761",
+      "property": "SCENARIA @ NORTH KIARA HILLS",
+      "unit_type": "CONDOMINIUM",
+      "price_psf": 552.0,
+      "price": 675000.0,
+      "price_text": "675,000"
+    },
+    {
+      "region": "Bamboo Hills / Segambut",
+      "source": "brickz",
+      "scraped_at": "2026-12-09T10:12:47.029864",
+      "property": "ANJALI NORTH KIARA",
+      "unit_type": "CONDOMINIUM",
+      "price_psf": 647.0,
+      "price": 1040000.0,
+      "price_text": "1,040,000"
+    },
+    {
+      "region": "Bamboo Hills / Segambut",
+      "source": "brickz",
+      "scraped_at": "2026-12-09T10:12:47.029966",
+      "property": "TAMAN PUSAT KEPONG",
+      "unit_type": "FLAT",
+      "price_psf": 266.0,
+      "price": 250000.0,
+      "price_text": "250,000"
+    },
+    {
+      "region": "Bamboo Hills / Segambut",
+      "source": "brickz",
+      "scraped_at": "2026-12-09T10:12:47.030066",
+      "property": "GREENVIEW APARTMENT",
+      "unit_type": "APARTMENT",
+      "price_psf": 220.0,
+      "price": 175000.0,
+      "price_text": "175,000"
+    },
+    {
+      "region": "Bamboo Hills / Segambut",
+      "source": "brickz",
+      "scraped_at": "2026-12-09T10:12:47.030164",
+      "property": "TAMAN SRI",
+      "unit_type": "TERRACE HOUSE",
+      "price_psf": 414.0,
+      "price": 610000.0,
+      "price_text": "610,000"
+    },
+    {
+      "region": "Bamboo Hills / Segambut",
+      "source": "brickz",
+      "scraped_at": "2026-12-09T10:12:47.030264",
+      "property": "TAMAN SRI BINTANG",
+      "unit_type": "TERRACE HOUSE",
+      "price_psf": 678.0,
+      "price": 1100000.0,
+      "price_text": "1,100,000"
+    },
+    {
+      "region": "Bamboo Hills / Segambut",
+      "source": "brickz",
+      "scraped_at": "2026-12-09T10:12:47.030373",
+      "property": "RESIDENSI HARMONI 2",
+      "unit_type": "APARTMENT,CONDOMINIUM",
+      "price_psf": 556.0,
+      "price": 870000.0,
+      "price_text": "870,000"
+    },
+    {
+      "region": "Bamboo Hills / Segambut",
+      "source": "brickz",
+      "type": "area_summary",
+      "scraped_at": "2026-12-09T10:12:47.030778",
+      "total_transactions": 207,
+      "total_projects": 40
+    }
+  ],
+  "market": [
+    {
+      "region": "Bamboo Hills / Segambut",
+      "source": "brickz",
+      "type": "area_summary",
+      "scraped_at": "2026-12-09T10:12:50.680295",
+      "total_transactions": 207,
+      "total_projects": 40
+    },
+    {
+      "region": "Old Klang Road",
+      "source": "brickz",
+      "type": "area_summary",
+      "scraped_at": "2026-12-09T10:12:54.249734",
+      "total_transactions": 468,
+      "total_projects": 89
+    },
+    {
+      "title": "Property Market",
+      "url": "https://napic.jpph.gov.my/archives/pasaran-harta-tanah",
+      "type": "publication",
+      "source": "napic",
+      "scraped_at": "2026-12-09T10:13:00.967602"
+    },
+    {
+      "title": "Property Sales Data WP. Kuala Lumpur Q3 2026",
+      "url": "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian Pasaran Harta Tanah/Jadual Data Transaksi Harta Tanah/Q3 2026/1. Jadual Transaksi Harta Tanah WP. Kuala Lumpur Q3 2026.xlsx",
+      "type": "transaction_data_file",
+      "source": "napic",
+      "scraped_at": "2026-12-09T10:13:06.691105"
+    },
+    {
+      "title": "Jadual Transaksi Harta Tanah WP. Kuala Lumpur Q1 2026",
+      "url": "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian Pasaran Harta Tanah/Jadual Data Transaksi Harta Tanah/Q1 2026/1. Jadual Transaksi Harta Tanah WP. Kuala Lumpur Q1 2026.xlsx",
+      "type": "transaction_data_file",
+      "source": "napic",
+      "scraped_at": "2026-12-09T10:13:06.691173"
+    }
+  ],
+  "news": [],
+  "details": [],
+  "errors": []
+}

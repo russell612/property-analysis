@@ -3884,5 +3884,37 @@
     "bedrooms": 1,
     "bathrooms": 500,
     "url": "https://www.propertyguru.com.my/property-listing/botanika-for-rent-by-hong-charng-lee-502386591"
+  },
+  {
+    "property": "Bamboo Hills Residences",
+    "region": "Bamboo Hills",
+    "area": "Segambut",
+    "type": "rent",
+    "source": "propertyguru",
+    "scraped_at": "2026-12-12T14:00:32.046912",
+    "title": "Aradia Residence @ Lake City KL North",
+    "price_text": "RM 2,999 /mo",
+    "price": 2999.0,
+    "price_psf": 2.67,
+    "size_sqft": 1122.0,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "url": "https://www.propertyguru.com.my/property-listing/aradia-residence-lake-city-kl-north-for-rent-by-chun-wei-502567289"
+  },
+  {
+    "property": "Bamboo Hills Residences",
+    "region": "Bamboo Hills",
+    "area": "Segambut",
+    "type": "rent",
+    "source": "propertyguru",
+    "scraped_at": "2026-12-12T14:00:32.048433",
+    "title": "Botanika",
+    "price_text": "RM 1,700 /mo",
+    "price": 1700.0,
+    "price_psf": 3.4,
+    "size_sqft": 500.0,
+    "bedrooms": 1,
+    "bathrooms": 500,
+    "url": "https://www.propertyguru.com.my/property-listing/botanika-for-rent-by-hong-charng-lee-502531856"
   }
 ]

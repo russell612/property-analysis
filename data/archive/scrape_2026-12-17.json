@@ -1,0 +1,152 @@
+{
+  "sale": [],
+  "rent": [
+    {
+      "property": "Bamboo Hills Residences",
+      "region": "Bamboo Hills",
+      "source": "iproperty",
+      "type": "building_info",
+      "scraped_at": "2026-12-17T04:59:22.125155",
+      "total_units": 517
+    },
+    {
+      "property": "Bamboo Hills Residences",
+      "region": "Bamboo Hills",
+      "area": "Segambut",
+      "type": "rent",
+      "source": "propertyguru",
+      "scraped_at": "2026-12-17T05:00:31.299529",
+      "title": "Botanika",
+      "price_text": "RM 1,700 /mo",
+      "price": 1700.0,
+      "price_psf": 3.4,
+      "size_sqft": 500.0,
+      "bedrooms": 1,
+      "bathrooms": 500,
+      "url": "https://www.propertyguru.com.my/property-listing/botanika-for-rent-by-hong-charng-lee-502531856"
+    },
+    {
+      "property": "Bamboo Hills Residences",
+      "region": "Bamboo Hills",
+      "area": "Segambut",
+      "type": "rent",
+      "source": "propertyguru",
+      "scraped_at": "2026-12-17T05:00:31.301000",
+      "title": "Sofiya Residensi",
+      "price_text": "RM 2,700 /mo",
+      "price": 2700.0,
+      "price_psf": 3.13,
+      "size_sqft": 862.0,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "url": "https://www.propertyguru.com.my/property-listing/sofiya-residensi-for-rent-by-mico-wong-500877268"
+    },
+    {
+      "property": "Bamboo Hills Residences",
+      "region": "Bamboo Hills",
+      "area": "Segambut",
+      "type": "rent",
+      "source": "propertyguru",
+      "scraped_at": "2026-12-17T05:00:31.301556",
+      "title": "Bayu Puteri 2",
+      "price_text": "RM 1,800 /mo",
+      "price": 1800.0,
+      "price_psf": 1.99,
+      "size_sqft": 904.0,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "url": "https://www.propertyguru.com.my/property-listing/bayu-puteri-2-for-rent-by-hong-charng-lee-502487122"
+    },
+    {
+      "property": "Bamboo Hills Residences",
+      "region": "Bamboo Hills",
+      "area": "Segambut",
+      "type": "rent",
+      "source": "propertyguru",
+      "scraped_at": "2026-12-17T05:00:31.302072",
+      "title": "Aradia Residence @ Lake City KL North",
+      "price_text": "RM 2,999 /mo",
+      "price": 2999.0,
+      "price_psf": 2.67,
+      "size_sqft": 1122.0,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "url": "https://www.propertyguru.com.my/property-listing/aradia-residence-lake-city-kl-north-for-rent-by-chun-wei-502567289"
+    },
+    {
+      "property": "Bamboo Hills Residences",
+      "region": "Bamboo Hills",
+      "area": "Segambut",
+      "type": "rent",
+      "source": "propertyguru",
+      "scraped_at": "2026-12-17T05:00:31.302582",
+      "title": "Botanika",
+      "price_text": "RM 2,200 /mo",
+      "price": 2200.0,
+      "price_psf": 1.83,
+      "size_sqft": 1200.0,
+      "bedrooms": 3,
+      "bathrooms": 1,
+      "url": "https://www.propertyguru.com.my/property-listing/botanika-for-rent-by-hong-charng-lee-502423583"
+    },
+    {
+      "property": "Bamboo Hills Residences",
+      "region": "Bamboo Hills",
+      "area": "Segambut",
+      "type": "rent",
+      "source": "propertyguru",
+      "scraped_at": "2026-12-17T05:00:31.303079",
+      "title": "Botanika",
+      "price_text": "RM 2,200 /mo",
+      "price": 2200.0,
+      "price_psf": 1.55,
+      "size_sqft": 1422.0,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "url": "https://www.propertyguru.com.my/property-listing/botanika-for-rent-by-hong-charng-lee-502319436"
+    },
+    {
+      "property": "Bamboo Hills Residences",
+      "region": "Bamboo Hills",
+      "area": "Segambut",
+      "type": "rent",
+      "source": "propertyguru",
+      "scraped_at": "2026-12-17T05:00:31.303569",
+      "title": "Botanika",
+      "price_text": "RM 1,600 /mo",
+      "price": 1600.0,
+      "price_psf": 3.2,
+      "size_sqft": 500.0,
+      "bedrooms": 1,
+      "bathrooms": 500,
+      "url": "https://www.propertyguru.com.my/property-listing/botanika-for-rent-by-hong-charng-lee-502386591"
+    }
+  ],
+  "transactions": [],
+  "market": [
+    {
+      "title": "Property Market",
+      "url": "https://napic.jpph.gov.my/archives/pasaran-harta-tanah",
+      "type": "publication",
+      "source": "napic",
+      "scraped_at": "2026-12-17T05:02:07.104582"
+    },
+    {
+      "title": "Property Sales Data WP. Kuala Lumpur Q3 2026",
+      "url": "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian Pasaran Harta Tanah/Jadual Data Transaksi Harta Tanah/Q3 2026/1. Jadual Transaksi Harta Tanah WP. Kuala Lumpur Q3 2026.xlsx",
+      "type": "transaction_data_file",
+      "source": "napic",
+      "scraped_at": "2026-12-17T05:02:12.592397"
+    },
+    {
+      "title": "Jadual Transaksi Harta Tanah WP. Kuala Lumpur Q1 2026",
+      "url": "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian Pasaran Harta Tanah/Jadual Data Transaksi Harta Tanah/Q1 2026/1. Jadual Transaksi Harta Tanah WP. Kuala Lumpur Q1 2026.xlsx",
+      "type": "transaction_data_file",
+      "source": "napic",
+      "scraped_at": "2026-12-17T05:02:12.592447"
+    }
+  ],
+  "news": [],
+  "details": [],
+  "errors": []
+}

@@ -1,14 +1,5 @@
 [
   {
-    "timestamp": "2026-09-18T03:44:33.136382",
-    "sale": 33,
-    "rent": 1,
-    "transactions": 11,
-    "market": 2,
-    "news": 0,
-    "errors": 0
-  },
-  {
     "timestamp": "2026-09-19T03:41:20.160281",
     "sale": 24,
     "rent": 0,
@@ -804,6 +795,15 @@
     "timestamp": "2026-12-17T05:02:12.700318",
     "sale": 0,
     "rent": 8,
+    "transactions": 0,
+    "market": 3,
+    "news": 0,
+    "errors": 0
+  },
+  {
+    "timestamp": "2026-12-18T04:25:31.932519",
+    "sale": 10,
+    "rent": 1,
     "transactions": 0,
     "market": 3,
     "news": 0,

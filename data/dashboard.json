@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T04:02:47.893546",
+  "last_updated": "2026-12-21T04:33:45.310144",
   "properties": {
     "Bamboo Hills Residences": {
       "info": {
@@ -13011,25 +13011,33 @@
   ],
   "market_overview": [
     {
+      "region": "Old Klang Road",
+      "source": "brickz",
+      "type": "area_summary",
+      "scraped_at": "2026-12-21T04:33:32.073187",
+      "total_transactions": 468,
+      "total_projects": 89
+    },
+    {
       "title": "Property Market",
       "url": "https://napic.jpph.gov.my/archives/pasaran-harta-tanah",
       "type": "publication",
       "source": "napic",
-      "scraped_at": "2026-12-20T04:02:42.717542"
+      "scraped_at": "2026-12-21T04:33:39.443988"
     },
     {
       "title": "Property Sales Data WP. Kuala Lumpur Q3 2026",
       "url": "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian Pasaran Harta Tanah/Jadual Data Transaksi Harta Tanah/Q3 2026/1. Jadual Transaksi Harta Tanah WP. Kuala Lumpur Q3 2026.xlsx",
       "type": "transaction_data_file",
       "source": "napic",
-      "scraped_at": "2026-12-20T04:02:47.878035"
+      "scraped_at": "2026-12-21T04:33:45.284171"
     },
     {
       "title": "Jadual Transaksi Harta Tanah WP. Kuala Lumpur Q1 2026",
       "url": "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian Pasaran Harta Tanah/Jadual Data Transaksi Harta Tanah/Q1 2026/1. Jadual Transaksi Harta Tanah WP. Kuala Lumpur Q1 2026.xlsx",
       "type": "transaction_data_file",
       "source": "napic",
-      "scraped_at": "2026-12-20T04:02:47.878082"
+      "scraped_at": "2026-12-21T04:33:45.284240"
     }
   ],
   "news": [],

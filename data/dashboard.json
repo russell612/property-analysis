@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T05:55:32.179446",
+  "last_updated": "2026-12-23T05:13:35.615252",
   "properties": {
     "Bamboo Hills Residences": {
       "info": {
@@ -637,6 +637,86 @@
           "bedrooms": 2,
           "bathrooms": 1,
           "url": "https://www.propertyguru.com.my/property-listing/bamboo-hills-residences-for-sale-by-freddy-ho-60276311"
+        },
+        {
+          "property": "Bamboo Hills Residences",
+          "region": "Bamboo Hills",
+          "area": "Segambut",
+          "type": "sale",
+          "source": "propertyguru",
+          "scraped_at": "2026-12-23T05:10:11.666361",
+          "title": "Bamboo Hills Residences",
+          "price_text": "RM 428,200",
+          "price": 428200.0,
+          "price_psf": 708.94,
+          "size_sqft": 604.0,
+          "bedrooms": 2,
+          "bathrooms": 1,
+          "url": "https://www.propertyguru.com.my/property-listing/bamboo-hills-residences-for-sale-by-wei-soong-soh-60523131"
+        },
+        {
+          "property": "Bamboo Hills Residences",
+          "region": "Bamboo Hills",
+          "area": "Segambut",
+          "type": "sale",
+          "source": "propertyguru",
+          "scraped_at": "2026-12-23T05:10:11.666984",
+          "title": "Bamboo Hills Residences",
+          "price_text": "RM 499,500",
+          "price": 499500.0,
+          "price_psf": 672.27,
+          "size_sqft": 743.0,
+          "bedrooms": 2,
+          "bathrooms": 2,
+          "url": "https://www.propertyguru.com.my/property-listing/bamboo-hills-residences-for-sale-by-wei-soong-soh-60507627"
+        },
+        {
+          "property": "Bamboo Hills Residences",
+          "region": "Bamboo Hills",
+          "area": "Segambut",
+          "type": "sale",
+          "source": "propertyguru",
+          "scraped_at": "2026-12-23T05:10:11.667583",
+          "title": "Bamboo Hills Residences",
+          "price_text": "RM 642,500",
+          "price": 642500.0,
+          "price_psf": 710.73,
+          "size_sqft": 904.0,
+          "bedrooms": 3,
+          "bathrooms": 2,
+          "url": "https://www.propertyguru.com.my/property-listing/bamboo-hills-residences-for-sale-by-wei-soong-soh-60606591"
+        },
+        {
+          "property": "Bamboo Hills Residences",
+          "region": "Bamboo Hills",
+          "area": "Segambut",
+          "type": "sale",
+          "source": "propertyguru",
+          "scraped_at": "2026-12-23T05:10:11.673775",
+          "title": "Bamboo Hills Residences",
+          "price_text": "RM 428,200",
+          "price": 428200.0,
+          "price_psf": 708.94,
+          "size_sqft": 604.0,
+          "bedrooms": 2,
+          "bathrooms": 1,
+          "url": "https://www.propertyguru.com.my/property-listing/bamboo-hills-residences-for-sale-by-wei-soong-soh-200500554"
+        },
+        {
+          "property": "Bamboo Hills Residences",
+          "region": "Bamboo Hills",
+          "area": "Segambut",
+          "type": "sale",
+          "source": "propertyguru",
+          "scraped_at": "2026-12-23T05:10:11.674425",
+          "title": "Bamboo Hills Residences",
+          "price_text": "RM 642,500",
+          "price": 642500.0,
+          "price_psf": 710.73,
+          "size_sqft": 904.0,
+          "bedrooms": 3,
+          "bathrooms": 2,
+          "url": "https://www.propertyguru.com.my/property-listing/bamboo-hills-residences-for-sale-by-wei-soong-soh-200493170"
         }
       ],
       "rent_listings": [
@@ -892,12 +972,12 @@
         "sale_price_min": 410000.0,
         "sale_price_max": 730000.0,
         "sale_price_median": 499500.0,
-        "sale_price_avg": 517730.56,
-        "total_sale_listings": 36,
+        "sale_price_avg": 519004.88,
+        "total_sale_listings": 41,
         "sale_psf_min": 529.41,
         "sale_psf_max": 807.52,
-        "sale_psf_median": 703.53,
-        "sale_psf_avg": 685.57,
+        "sale_psf_median": 705.75,
+        "sale_psf_avg": 687.61,
         "rent_price_min": 700.0,
         "rent_price_max": 5200.0,
         "rent_price_median": 2200.0,
@@ -12903,19 +12983,19 @@
         "United Point Residence",
         "Tuan Residency"
       ],
-      "total_sale_listings": 182,
+      "total_sale_listings": 187,
       "total_rent_listings": 99,
       "total_transactions": 48,
       "stats": {
         "sale_price_min": 333000.0,
         "sale_price_max": 850000.0,
         "sale_price_median": 590000.0,
-        "sale_price_avg": 590384.95,
-        "total_sale_listings": 180,
+        "sale_price_avg": 588703.74,
+        "total_sale_listings": 185,
         "sale_psf_min": 386.76,
         "sale_psf_max": 807.52,
         "sale_psf_median": 605.43,
-        "sale_psf_avg": 607.1,
+        "sale_psf_avg": 609.68,
         "rent_price_min": 700.0,
         "rent_price_max": 5200.0,
         "rent_price_median": 2200.0,
@@ -13015,21 +13095,21 @@
       "url": "https://napic.jpph.gov.my/archives/pasaran-harta-tanah",
       "type": "publication",
       "source": "napic",
-      "scraped_at": "2026-12-22T05:55:26.230080"
+      "scraped_at": "2026-12-23T05:13:30.440183"
     },
     {
       "title": "Property Sales Data WP. Kuala Lumpur Q3 2026",
       "url": "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian Pasaran Harta Tanah/Jadual Data Transaksi Harta Tanah/Q3 2026/1. Jadual Transaksi Harta Tanah WP. Kuala Lumpur Q3 2026.xlsx",
       "type": "transaction_data_file",
       "source": "napic",
-      "scraped_at": "2026-12-22T05:55:32.163927"
+      "scraped_at": "2026-12-23T05:13:35.590629"
     },
     {
       "title": "Jadual Transaksi Harta Tanah WP. Kuala Lumpur Q1 2026",
       "url": "https://napic.jpph.gov.my/storage/app/media//3-penerbitan/Shahrul/Bahagian Pasaran Harta Tanah/Jadual Data Transaksi Harta Tanah/Q1 2026/1. Jadual Transaksi Harta Tanah WP. Kuala Lumpur Q1 2026.xlsx",
       "type": "transaction_data_file",
       "source": "napic",
-      "scraped_at": "2026-12-22T05:55:32.163968"
+      "scraped_at": "2026-12-23T05:13:35.590693"
     }
   ],
   "news": [],

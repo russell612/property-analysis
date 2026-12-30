@@ -1,0 +1,333 @@
+{
+  "sale": [
+    {
+      "property": "GenStarz",
+      "region": "Old Klang Road",
+      "area": "Old Klang Road",
+      "type": "sale",
+      "source": "propertyguru",
+      "scraped_at": "2026-12-30T05:25:50.096955",
+      "title": "Gen Starz",
+      "price_text": "RM 856,000",
+      "price": 856000.0,
+      "price_psf": 978.29,
+      "size_sqft": 875.0,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "url": "https://www.propertyguru.com.my/property-listing/gen-starz-for-sale-by-megan-khoo-43072296"
+    },
+    {
+      "property": "GenStarz",
+      "region": "Old Klang Road",
+      "area": "Old Klang Road",
+      "type": "sale",
+      "source": "propertyguru",
+      "scraped_at": "2026-12-30T05:25:50.102793",
+      "title": "Gen Starz",
+      "price_text": "RM 698,800",
+      "price": 698800.0,
+      "price_psf": 799.54,
+      "size_sqft": 874.0,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "url": "https://www.propertyguru.com.my/property-listing/gen-starz-for-sale-by-wei-soong-soh-502243029"
+    },
+    {
+      "property": "GenStarz",
+      "region": "Old Klang Road",
+      "area": "Old Klang Road",
+      "type": "sale",
+      "source": "propertyguru",
+      "scraped_at": "2026-12-30T05:25:50.106403",
+      "title": "Gen Starz",
+      "price_text": "RM 856,000",
+      "price": 856000.0,
+      "price_psf": 979.41,
+      "size_sqft": 874.0,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "url": "https://www.propertyguru.com.my/property-listing/gen-starz-for-sale-by-jacky-yong-501981359"
+    },
+    {
+      "property": "GenStarz",
+      "region": "Old Klang Road",
+      "area": "Old Klang Road",
+      "type": "sale",
+      "source": "propertyguru",
+      "scraped_at": "2026-12-30T05:25:50.110461",
+      "title": "Gen Starz",
+      "price_text": "RM 548,000",
+      "price": 548000.0,
+      "price_psf": 685.0,
+      "size_sqft": 800.0,
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "url": "https://www.propertyguru.com.my/property-listing/gen-starz-for-sale-by-ivy-low-501970248"
+    },
+    {
+      "property": "GenStarz",
+      "region": "Old Klang Road",
+      "area": "Old Klang Road",
+      "type": "sale",
+      "source": "propertyguru",
+      "scraped_at": "2026-12-30T05:25:50.114062",
+      "title": "Gen Starz",
+      "price_text": "RM 558,000",
+      "price": 558000.0,
+      "price_psf": 620.0,
+      "size_sqft": 900.0,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "url": "https://www.propertyguru.com.my/property-listing/gen-starz-for-sale-by-ivy-low-501970285"
+    }
+  ],
+  "rent": [
+    {
+      "property": "Bamboo Hills Residences",
+      "region": "Bamboo Hills",
+      "source": "iproperty",
+      "type": "building_info",
+      "scraped_at": "2026-12-30T05:25:17.955042",
+      "total_units": 517
+    }
+  ],
+  "transactions": [
+    {
+      "region": "Bamboo Hills / Segambut",
+      "source": "brickz",
+      "scraped_at": "2026-12-30T05:26:55.344895",
+      "property": "THE ERA @ DUTA NORTH",
+      "unit_type": "SERVICE RESIDENCE",
+      "price_psf": 794.0,
+      "price": 814770.0,
+      "price_text": "814,770"
+    },
+    {
+      "region": "Bamboo Hills / Segambut",
+      "source": "brickz",
+      "scraped_at": "2026-12-30T05:26:55.345024",
+      "property": "TAMAN SRI SINAR",
+      "unit_type": "TERRACE HOUSE",
+      "price_psf": 630.0,
+      "price": 418000.0,
+      "price_text": "418,000"
+    },
+    {
+      "region": "Bamboo Hills / Segambut",
+      "source": "brickz",
+      "scraped_at": "2026-12-30T05:26:55.345123",
+      "property": "KONDOMINIUM MULBERI",
+      "unit_type": "CONDOMINIUM",
+      "price_psf": 526.0,
+      "price": 576700.0,
+      "price_text": "576,700"
+    },
+    {
+      "region": "Bamboo Hills / Segambut",
+      "source": "brickz",
+      "scraped_at": "2026-12-30T05:26:55.345217",
+      "property": "SCENARIA @ NORTH KIARA HILLS",
+      "unit_type": "CONDOMINIUM",
+      "price_psf": 552.0,
+      "price": 675000.0,
+      "price_text": "675,000"
+    },
+    {
+      "region": "Bamboo Hills / Segambut",
+      "source": "brickz",
+      "scraped_at": "2026-12-30T05:26:55.345312",
+      "property": "ANJALI NORTH KIARA",
+      "unit_type": "CONDOMINIUM",
+      "price_psf": 647.0,
+      "price": 1040000.0,
+      "price_text": "1,040,000"
+    },
+    {
+      "region": "Bamboo Hills / Segambut",
+      "source": "brickz",
+      "scraped_at": "2026-12-30T05:26:55.345404",
+      "property": "TAMAN PUSAT KEPONG",
+      "unit_type": "FLAT",
+      "price_psf": 266.0,
+      "price": 250000.0,
+      "price_text": "250,000"
+    },
+    {
+      "region": "Bamboo Hills / Segambut",
+      "source": "brickz",
+      "scraped_at": "2026-12-30T05:26:55.345497",
+      "property": "GREENVIEW APARTMENT",
+      "unit_type": "APARTMENT",
+      "price_psf": 220.0,
+      "price": 175000.0,
+      "price_text": "175,000"
+    },
+    {
+      "region": "Bamboo Hills / Segambut",
+      "source": "brickz",
+      "scraped_at": "2026-12-30T05:26:55.345587",
+      "property": "TAMAN SRI",
+      "unit_type": "TERRACE HOUSE",
+      "price_psf": 414.0,
+      "price": 610000.0,
+      "price_text": "610,000"
+    },
+    {
+      "region": "Bamboo Hills / Segambut",
+      "source": "brickz",
+      "scraped_at": "2026-12-30T05:26:55.345677",
+      "property": "TAMAN SRI BINTANG",
+      "unit_type": "TERRACE HOUSE",
+      "price_psf": 678.0,
+      "price": 1100000.0,
+      "price_text": "1,100,000"
+    },
+    {
+      "region": "Bamboo Hills / Segambut",
+      "source": "brickz",
+      "scraped_at": "2026-12-30T05:26:55.345788",
+      "property": "RESIDENSI HARMONI 2",
+      "unit_type": "APARTMENT,CONDOMINIUM",
+      "price_psf": 556.0,
+      "price": 870000.0,
+      "price_text": "870,000"
+    },
+    {
+      "region": "Bamboo Hills / Segambut",
+      "source": "brickz",
+      "type": "area_summary",
+      "scraped_at": "2026-12-30T05:26:55.346165",
+      "total_transactions": 207,
+      "total_projects": 40
+    },
+    {
+      "region": "Old Klang Road",
+      "source": "brickz",
+      "scraped_at": "2026-12-30T05:26:59.254157",
+      "property": "OUG PARKLANE",
+      "unit_type": "SERVICE RESIDENCE",
+      "price_psf": 415.0,
+      "price": 397500.0,
+      "price_text": "397,500"
+    },
+    {
+      "region": "Old Klang Road",
+      "source": "brickz",
+      "scraped_at": "2026-12-30T05:26:59.254281",
+      "property": "OVERSEAS UNION GARDEN",
+      "unit_type": "BUNGALOW,SEMI-D,TERRACE HOUSE",
+      "price_psf": 533.0,
+      "price": 934000.0,
+      "price_text": "934,000"
+    },
+    {
+      "region": "Old Klang Road",
+      "source": "brickz",
+      "scraped_at": "2026-12-30T05:26:59.254379",
+      "property": "HAPPY GARDEN",
+      "unit_type": ", LEASEHOLDTERRACE HOUSE",
+      "price_psf": 455.0,
+      "price": 784000.0,
+      "price_text": "784,000"
+    },
+    {
+      "region": "Old Klang Road",
+      "source": "brickz",
+      "scraped_at": "2026-12-30T05:26:59.254472",
+      "property": "RESIDENSI WALTZ",
+      "unit_type": "CONDOMINIUM",
+      "price_psf": 785.0,
+      "price": 1314720.0,
+      "price_text": "1,314,720"
+    },
+    {
+      "region": "Old Klang Road",
+      "source": "brickz",
+      "scraped_at": "2026-12-30T05:26:59.254570",
+      "property": "TAMAN YARL",
+      "unit_type": "BUNGALOW,SEMI-D,TERRACE HOUSE",
+      "price_psf": 457.0,
+      "price": 1442389.0,
+      "price_text": "1,442,389"
+    },
+    {
+      "region": "Old Klang Road",
+      "source": "brickz",
+      "scraped_at": "2026-12-30T05:26:59.254661",
+      "property": "MEADOW PARK 2",
+      "unit_type": "CONDOMINIUM",
+      "price_psf": 486.0,
+      "price": 450000.0,
+      "price_text": "450,000"
+    },
+    {
+      "region": "Old Klang Road",
+      "source": "brickz",
+      "scraped_at": "2026-12-30T05:26:59.254766",
+      "property": "LE YUAN RESIDENCE",
+      "unit_type": "CONDOMINIUM",
+      "price_psf": 505.0,
+      "price": 850000.0,
+      "price_text": "850,000"
+    },
+    {
+      "region": "Old Klang Road",
+      "source": "brickz",
+      "scraped_at": "2026-12-30T05:26:59.254858",
+      "property": "VERVE SUITES KL SOUTH",
+      "unit_type": "SERVICE RESIDENCE",
+      "price_psf": 819.0,
+      "price": 688000.0,
+      "price_text": "688,000"
+    },
+    {
+      "region": "Old Klang Road",
+      "source": "brickz",
+      "scraped_at": "2026-12-30T05:26:59.254949",
+      "property": "THE LEGACY OUG",
+      "unit_type": "APARTMENT,CONDOMINIUM",
+      "price_psf": 724.0,
+      "price": 987800.0,
+      "price_text": "987,800"
+    },
+    {
+      "region": "Old Klang Road",
+      "source": "brickz",
+      "scraped_at": "2026-12-30T05:26:59.255041",
+      "property": "UNITED GARDEN (TAMAN LEE YAN LIAN)",
+      "unit_type": "FLAT",
+      "price_psf": 273.0,
+      "price": 200000.0,
+      "price_text": "200,000"
+    },
+    {
+      "region": "Old Klang Road",
+      "source": "brickz",
+      "type": "area_summary",
+      "scraped_at": "2026-12-30T05:26:59.255422",
+      "total_transactions": 468,
+      "total_projects": 89
+    }
+  ],
+  "market": [
+    {
+      "region": "Bamboo Hills / Segambut",
+      "source": "brickz",
+      "type": "area_summary",
+      "scraped_at": "2026-12-30T05:27:03.181906",
+      "total_transactions": 207,
+      "total_projects": 40
+    },
+    {
+      "region": "Old Klang Road",
+      "source": "brickz",
+      "type": "area_summary",
+      "scraped_at": "2026-12-30T05:27:06.530238",
+      "total_transactions": 468,
+      "total_projects": 89
+    }
+  ],
+  "news": [],
+  "details": [],
+  "errors": []
+}
